@@ -1,0 +1,34 @@
+# Third-party data (linked, not redistributed)
+real_dataset/
+textures/
+
+# Generated / large artifacts (reproducible from scripts)
+output/coco_data/
+output/figures/infer_out/
+output_preview/
+
+# CAD geometry — third-party; keep only CAD_SOURCES.md
+cad/raw_step/
+cad/*.obj
+cad/*.stl
+cad/*.step
+cad/*.stp
+cad/*.fbx
+cad/*.blend
+cad/*.glb
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+
+# Scratch / logs / diagnostics
+_*
+scripts/_*
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
