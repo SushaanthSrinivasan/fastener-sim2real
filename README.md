@@ -72,12 +72,10 @@ high confidence, plus one honest failure case (a thin R-clip near the frame edge
   physics-dropped parts, randomized lighting/pose, auto-labeled (zero manual annotation).
 - **Model:** RF-DETR Small (Roboflow's open-source detector, Apache-2.0), 512px,
   Objects365-pretrained, 30 epochs.
-- **Toolchain (Roboflow end-to-end):** Roboflow Universe for the dataset → Roboflow **hosted Train
-  + Model Eval** for rapid prototyping and the confusion-matrix diagnosis (hosted synthetic-only
-  prototype: 29.5%) → Roboflow's **open-source RF-DETR** run locally on an RTX 5090 for the full
-  A/B/C ablation sweep → Roboflow **Inference** for the deploy path.
-
-> **Roboflow project:** `<ROBOFLOW_PROJECT_URL>`
+- **Toolchain (Roboflow):** Roboflow Universe for the dataset → Roboflow **hosted Train + Model
+  Eval** for rapid prototyping and the confusion-matrix diagnosis (hosted synthetic-only prototype:
+  29.5%) → Roboflow's **open-source RF-DETR** run locally on an RTX 5090 for the full A/B/C
+  ablation sweep.
 
 ---
 
